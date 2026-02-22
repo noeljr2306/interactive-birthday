@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday, Chiamaka ✨</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Great+Vibes&family=Raleway:wght@200;300;400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div id="cosmos"></div>
+    <canvas id="starfield"></canvas>
+
+    <div id="stage">
+      <div class="hdr">
+        <h1 class="hdr-main">Happy Birthday</h1>
+        <h1 class="hdr-name">Chiamaka</h1>
+      </div>
+
+      <div class="cake-scene" id="cakeScene">
+        <div class="candle-ambient" id="candleAmbient"></div>
+
+        <div
+          class="sparkle"
+          style="
+            top: -10px;
+            left: -30px;
+            animation-duration: 3s;
+            animation-delay: 0s;
+          "
+        >
+          ✦
+        </div>
+        <div
+          class="sparkle"
+          style="
+            top: 20px;
+            right: -35px;
+            animation-duration: 4s;
+            animation-delay: 0.7s;
+            color: #f0a8c8;
+          "
+        >
+          ✧
+        </div>
+        <div
+          class="sparkle"
+          style="
+            bottom: 60px;
+            left: -40px;
+            animation-duration: 3.5s;
+            animation-delay: 1.2s;
+            color: #ffe599;
+          "
+        >
+          ✦
+        </div>
+        <div
+          class="sparkle"
+          style="
+            bottom: 80px;
+            right: -42px;
+            animation-duration: 2.8s;
+            animation-delay: 0.3s;
+            color: #7fffd4;
+          "
+        >
+          ✧
+        </div>
+        <div
+          class="sparkle"
+          style="
+            top: 50px;
+            left: -50px;
+            animation-duration: 5s;
+            animation-delay: 2s;
+            font-size: 10px;
+          "
+        >
+          ⋆
+        </div>
+        <div
+          class="sparkle"
+          style="
+            top: 80px;
+            right: -48px;
+            animation-duration: 4.5s;
+            animation-delay: 1s;
+            font-size: 10px;
+            color: #f0a8c8;
+          "
+        >
+          ⋆
+        </div>
+
+        <div class="candle-group">
+          <div class="flame-wrap" id="flameWrap">
+            <div class="f-outer-glow" id="flameGlow"></div>
+            <svg class="f-svg" id="flameSvg" viewBox="0 0 30 54" fill="none">
+              <defs>
+                <radialGradient id="rg1" cx="50%" cy="82%" r="58%">
+                  <stop offset="0%" stop-color="#fffbe0" />
+                  <stop offset="20%" stop-color="#ffe066" />
+                  <stop offset="55%" stop-color="#ff8800" />
+                  <stop offset="100%" stop-color="#cc2000" stop-opacity="0" />
+                </radialGradient>
+                <radialGradient id="rg2" cx="50%" cy="88%" r="48%">
+                  <stop offset="0%" stop-color="#fffef8" />
+                  <stop offset="40%" stop-color="#ffdd44" />
+                  <stop offset="100%" stop-color="transparent" />
+                </radialGradient>
+              </defs>
+              <path
+                d="M15 54C4 47,0 36,2 24C4 12,8 5,15 0C22 5,26 12,28 24C30 36,26 47,15 54Z"
+                fill="url(#rg1)"
+              />
+              <path
+                d="M15 48C9 42,7 33,8 23C9 13,11 8,15 3C19 8,21 13,22 23C23 33,21 42,15 48Z"
+                fill="url(#rg2)"
+                opacity="0.85"
+              />
+            </svg>
+          </div>
+          <div class="candle-body">
+            <div class="candle-wick"></div>
+            <div class="c-drip c-drip1"></div>
+            <div class="c-drip c-drip2"></div>
+          </div>
+        </div>
+
+        <div class="tier-top">
+          <div class="drip-row">
+            <div
+              class="drip-item"
+              style="
+                --dh: 13px;
+                width: 8px;
+                background: linear-gradient(#ddc8ff, #c8a8f0);
+              "
+            ></div>
+            <div
+              class="drip-item"
+              style="
+                --dh: 9px;
+                width: 7px;
+                background: linear-gradient(#ddc8ff, #c8a8f0);
+              "
+            ></div>
+            <div
+              class="drip-item"
+              style="
+                --dh: 15px;
+                width: 8px;
+                background: linear-gradient(#ddc8ff, #c8a8f0);
+              "
+            ></div>
+            <div
+              class="drip-item"
+              style="
+                --dh: 11px;
+                width: 6px;
+                background: linear-gradient(#ddc8ff, #c8a8f0);
+              "
+            ></div>
+            <div
+              class="drip-item"
+              style="
+                --dh: 14px;
+                width: 8px;
+                background: linear-gradient(#ddc8ff, #c8a8f0);
+              "
+            ></div>
+          </div>
+          <div
+            class="gem"
+            style="
+              top: 18px;
+              left: 18%;
+              background: #ffe599;
+              box-shadow: 0 0 6px #ffe599;
+              animation-delay: 0.2s;
+            "
+          ></div>
+          <div
+            class="gem"
+            style="
+              top: 30px;
+              left: 50%;
+              background: #f0a8c8;
+              box-shadow: 0 0 6px #f0a8c8;
+              animation-delay: 0.8s;
+            "
+          ></div>
+          <div
+            class="gem"
+            style="
+              top: 18px;
+              right: 15%;
+              background: #7fffd4;
+              box-shadow: 0 0 6px #7fffd4;
+              animation-delay: 1.4s;
+            "
+          ></div>
+        </div>
+
+        <div class="tier-mid">
+          <div class="drip-row">
+            <div
+              class="drip-item"
+              style="
+                --dh: 11px;
+                width: 7px;
+                background: linear-gradient(#c0fff0, #70d0b8);
+              "
+            ></div>
+            <div
+              class="drip-item"
+              style="
+                --dh: 17px;
+                width: 8px;
+                background: linear-gradient(#c0fff0, #70d0b8);
+              "
+            ></div>
+            <div
+              class="drip-item"
+              style="
+                --dh: 10px;
+                width: 7px;
+                background: linear-gradient(#c0fff0, #70d0b8);
+              "
+            ></div>
+            <div
+              class="drip-item"
+              style="
+                --dh: 14px;
+                width: 8px;
+                background: linear-gradient(#c0fff0, #70d0b8);
+              "
+            ></div>
+            <div
+              class="drip-item"
+              style="
+                --dh: 12px;
+                width: 7px;
+                background: linear-gradient(#c0fff0, #70d0b8);
+              "
+            ></div>
+            <div
+              class="drip-item"
+              style="
+                --dh: 9px;
+                width: 6px;
+                background: linear-gradient(#c0fff0, #70d0b8);
+              "
+            ></div>
+          </div>
+          <div
+            class="gem"
+            style="
+              top: 22px;
+              left: 12%;
+              background: #c8b8ff;
+              box-shadow: 0 0 6px #c8b8ff;
+              animation-delay: 0.5s;
+            "
+          ></div>
+          <div
+            class="gem"
+            style="
+              top: 35px;
+              left: 35%;
+              background: #ffe599;
+              box-shadow: 0 0 6px #ffe599;
+              animation-delay: 1.1s;
+            "
+          ></div>
+          <div
+            class="gem"
+            style="
+              top: 20px;
+              left: 60%;
+              background: #f0a8c8;
+              box-shadow: 0 0 6px #f0a8c8;
+              animation-delay: 0s;
+            "
+          ></div>
+          <div
+            class="gem"
+            style="
+              top: 38px;
+              right: 12%;
+              background: #7fffd4;
+              box-shadow: 0 0 6px #7fffd4;
+              animation-delay: 1.7s;
+            "
+          ></div>
+        </div>
+
+        <div class="tier-base">
+          <div class="drip-row">
+            <div
+              class="drip-item"
+              style="
+                --dh: 12px;
+                width: 7px;
+                background: linear-gradient(#ffd0e8, #f090c0);
+              "
+            ></div>
+            <div
+              class="drip-item"
+              style="
+                --dh: 19px;
+                width: 8px;
+                background: linear-gradient(#ffd0e8, #f090c0);
+              "
+            ></div>
+            <div
+              class="drip-item"
+              style="
+                --dh: 11px;
+                width: 7px;
+                background: linear-gradient(#ffd0e8, #f090c0);
+              "
+            ></div>
+            <div
+              class="drip-item"
+              style="
+                --dh: 15px;
+                width: 8px;
+                background: linear-gradient(#ffd0e8, #f090c0);
+              "
+            ></div>
+            <div
+              class="drip-item"
+              style="
+                --dh: 13px;
+                width: 7px;
+                background: linear-gradient(#ffd0e8, #f090c0);
+              "
+            ></div>
+            <div
+              class="drip-item"
+              style="
+                --dh: 17px;
+                width: 9px;
+                background: linear-gradient(#ffd0e8, #f090c0);
+              "
+            ></div>
+            <div
+              class="drip-item"
+              style="
+                --dh: 10px;
+                width: 6px;
+                background: linear-gradient(#ffd0e8, #f090c0);
+              "
+            ></div>
+          </div>
+          <div
+            class="gem"
+            style="
+              top: 18px;
+              left: 8%;
+              background: #ffe599;
+              box-shadow: 0 0 8px #ffe599;
+              animation-delay: 0.3s;
+            "
+          ></div>
+          <div
+            class="gem"
+            style="
+              top: 35px;
+              left: 22%;
+              background: #c8b8ff;
+              box-shadow: 0 0 8px #c8b8ff;
+              animation-delay: 0.9s;
+            "
+          ></div>
+          <div
+            class="gem"
+            style="
+              top: 18px;
+              left: 42%;
+              background: #7fffd4;
+              box-shadow: 0 0 8px #7fffd4;
+              animation-delay: 1.5s;
+            "
+          ></div>
+          <div
+            class="gem"
+            style="
+              top: 38px;
+              left: 62%;
+              background: #f0a8c8;
+              box-shadow: 0 0 8px #f0a8c8;
+              animation-delay: 0.6s;
+            "
+          ></div>
+          <div
+            class="gem"
+            style="
+              top: 20px;
+              right: 8%;
+              background: #ffe599;
+              box-shadow: 0 0 8px #ffe599;
+              animation-delay: 2s;
+            "
+          ></div>
+        </div>
+
+        <div class="cake-plate"></div>
+        <div class="plate-glow"></div>
+      </div>
+
+      <div id="blowHint">
+        <span class="hint-icon">💨</span>
+        <span class="hint-text">blow the candle to reveal a secret</span>
+      </div>
+    </div>
+
+    <!-- LOVE OVERLAY -->
+    <div id="loveOverlay">
+      <div class="love-content">
+        <div class="constellation">✦ ✧ ✦ ✧ ✦</div>
+        <h1 class="love-heading">For You, Chiamaka</h1>
+        <div class="love-rule"></div>
+
+        <div class="love-body">
+          <p>
+            Some people become important slowly…<br />
+            but somehow, you just
+            <strong><em>randomly became my closest friend</em></strong
+            >, and I’m really grateful for that.
+          </p>
+
+          <p>
+            You’re honestly <em>so beautiful</em>  but the best thing about you
+            isn’t even that.<br />
+            It’s your <strong><em>smile</em></strong
+            >.<br />
+            That smile? It changes everything. Please
+            <em>never stop smiling</em>.
+          </p>
+
+          <p>
+            I genuinely wish you <em>the absolute best</em> in life.<br />
+            You deserve happiness, peace, success and <em>everything good</em>.
+          </p>
+
+          <p>
+            And yes… I’m a <em>broke boy</em> right now 😅<br />
+            This site is the best I could do for you at the moment menn.<br />
+            But I promise, I’ll do something
+            <strong><em>even better</em></strong> in the future.
+          </p>
+
+          <p>
+            <strong><em>Happy Birthday, Chiamaka.</em></strong
+            ><br />
+            You mean more than you know. 🤍
+          </p>
+        </div>
+
+        <div class="love-rule" style="transition-delay: 5.4s"></div>
+
+        <div class="signoff">
+          <h1 class="signoff-from">With all of my heart,</h1>
+          <div class="signoff-name">Noel</div>
+          <div class="signoff-faithful">
+            Yours faithfully — always &amp; forever 🤍
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
