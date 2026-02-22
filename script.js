@@ -272,7 +272,7 @@ const App = (() => {
           `;
 
           effectsLayer.appendChild(s);
-          setTimeout(() => s.remove(), 3800);
+          setTimeout(() => s.remove(), 2000);
 
         }, i * 140);
       }
